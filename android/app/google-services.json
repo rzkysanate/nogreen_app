@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "694048316652",
+    "project_id": "nogreen-app-ce512",
+    "storage_bucket": "nogreen-app-ce512.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694048316652:android:196a8fec6ee3108fa899c9",
+        "android_client_info": {
+          "package_name": "com.example.nogreen_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "694048316652-esp5g93qjlhdsd41b6g16bhi70ojqp0b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nogreen_app",
+            "certificate_hash": "92fcc56634e3cc308feef597792302242e82f4dc"
+          }
+        },
+        {
+          "client_id": "694048316652-teru2sj55rum95kkav5k7bl5dum4p0qj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4ybI8ERmXHjcRfMofd_7MIvzDhC7BzFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "694048316652-teru2sj55rum95kkav5k7bl5dum4p0qj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
